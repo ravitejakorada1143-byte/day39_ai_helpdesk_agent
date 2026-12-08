@@ -1,0 +1,437 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.topbar {
+    background: white;
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e8edf4;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #315efb;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    font-size: 19px;
+}
+
+.brand span {
+    font-size: 12px;
+    color: #8993a5;
+}
+
+.header-right {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.online-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: #16a34a;
+    margin-right: 5px;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+.welcome-section {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #315efb;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.welcome-text {
+    color: #7b8799;
+    font-size: 14px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+}
+
+.stat-card span {
+    color: #7b8799;
+    font-size: 13px;
+}
+
+.stat-card h2 {
+    margin-top: 12px;
+    font-size: 27px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.panel {
+    background: white;
+    border: 1px solid #edf0f5;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.panel-heading h2 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.panel-heading p {
+    color: #8993a5;
+    font-size: 13px;
+}
+
+.heading-icon {
+    background: #eaf0ff;
+    color: #315efb;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce2eb;
+    border-radius: 7px;
+    font-size: 13px;
+    font-family: inherit;
+    background: white;
+    color: #334155;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #315efb;
+    box-shadow: 0 0 0 3px rgba(49, 94, 251, 0.08);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+#submitButton {
+    width: 100%;
+    border: none;
+    background: #315efb;
+    color: white;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submitButton:hover {
+    background: #244bd6;
+}
+
+#submitButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#submitButton span {
+    margin-left: 8px;
+}
+
+#message {
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.refresh-button {
+    background: #eaf0ff;
+    border: none;
+    color: #315efb;
+    border-radius: 7px;
+    padding: 9px 13px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.ticket-card {
+    border: 1px solid #e8edf4;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.ticket-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.ticket-id {
+    color: #315efb;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.ticket-card h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.ticket-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #8490a2;
+    font-size: 12px;
+}
+
+.status, .priority {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status-open {
+    background: #fff4d9;
+    color: #a56b00;
+}
+
+.status-progress {
+    background: #e6efff;
+    color: #315efb;
+}
+
+.status-resolved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.priority-high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority-medium {
+    background: #fff4d9;
+    color: #a56b00;
+}
+
+.priority-low {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.ticket-date {
+    color: #9aa4b2;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 45px 10px;
+    color: #8993a5;
+}
+
+.empty-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.empty-state h3 {
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: #9aa4b2;
+    font-size: 12px;
+    padding: 30px 0 10px;
+}
+
+@media (max-width: 850px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .main-container {
+        padding: 25px 14px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .welcome-section h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* Day 39 - AI Help Desk Agent */
+
+#processAiButton {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #315efb;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#processAiButton:hover {
+    background: #244bd6;
+}
+
+#processAiButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#agentMessage {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ai-response {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #c7d2fe;
+    border-radius: 9px;
+    background: #f0f4ff;
+}
+
+.ai-response h4 {
+    margin-bottom: 10px;
+    color: #315efb;
+    font-size: 14px;
+}
+
+.ai-response p {
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
